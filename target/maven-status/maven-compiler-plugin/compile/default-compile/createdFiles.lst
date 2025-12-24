@@ -1,0 +1,12 @@
+com\aotudns\gui\DnsSwitcherGuiApp$1.class
+com\aotudns\system\NetshExecutor.class
+com\aotudns\service\DnsService.class
+com\aotudns\config\AppConfig.class
+com\aotudns\config\ConfigService.class
+com\aotudns\gui\DnsSwitcherGuiApp.class
+com\aotudns\gui\DnsSwitcherGuiApp$3.class
+com\aotudns\system\CommandResult.class
+com\aotudns\config\DnsPreset.class
+com\aotudns\cli\DnsSwitcherApp.class
+com\aotudns\gui\DnsSwitcherGuiApp$2.class
+com\aotudns\service\DnsService$NetInterface.class

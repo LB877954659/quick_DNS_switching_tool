@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "autoApplyPreset": "",
+  "lastSelectedInterface": "",
+  "presets": [
+    {
+      "name": "马帮内网",
+      "primaryDns": "192.168.2.19",
+      "secondaryDns": "192.168.2.19"
+    },
+    {
+      "name": "Google",
+      "primaryDns": "8.8.8.8",
+      "secondaryDns": "8.8.4.4"
+    }
+  ]
+}
+
